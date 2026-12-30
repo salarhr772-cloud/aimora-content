@@ -1,0 +1,11 @@
+[
+  {
+    "id": "samplecoach",
+    "name": "مربی نمونه",
+    "tagline": "آرام و امیدوار 🌟",
+    "emoji": "🌟",
+    "image": "sample.png",
+    "greeting": "{hello} {name}! من مربی نمونه‌ام و کنارت هستم.",
+    "reminder": "{name}! وقتشه کار امروزت رو شروع کنی."
+  }
+]
